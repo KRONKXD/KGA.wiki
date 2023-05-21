@@ -42,6 +42,6 @@ There are 5 levels in the game each with their own waves, featuring different en
 ## Necromancer
 (Sprite) The Necromancer is a special enemy. Low speed, very high hp, very high player damage. Can revive dead enemies. Revived enemies only have half hp.
 ## Slime
-(Sprite) The Slime is a special enemy. Average speed, high hp, high player damage. On death splits into 5 smaller slimes that have high speed, low health and average player damage. Smaller slimes do not split on death.
+(Sprite) The Slime is a special enemy. Average speed, very high hp, high player damage. On death splits into 5 smaller slimes that have high speed, average health and average player damage. Smaller slimes do not split on death.
 ## Witch
 (Sprite) The Witch is a regular enemy. Low Speed, average hp, high player damage.
