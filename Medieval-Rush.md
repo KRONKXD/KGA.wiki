@@ -26,7 +26,7 @@ There are 5 levels in the game each with their own waves, featuring different en
 (Ingame fotkė su range) The Wizard tower is the first tower that is available for purchase from the shop. It has a big range with average damage and fire rate.
 # Priešai
 ## Archer
-![]([Imgur](https://i.imgur.com/4Mgb729.png))The Archer is a regular enemy. Average speed, low hp, average player damage. 
+![](https://i.imgur.com/4Mgb729.png)The Archer is a regular enemy. Average speed, low hp, average player damage. 
 ## Centaur
 (Sprite) The Centaur is a regular enemy. High speed, average hp, average player damage.
 ## Cyclops
