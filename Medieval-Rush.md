@@ -1,0 +1,47 @@
+Medieval Rush is a classic tower defense genre game. It features 5 levels, 5 towers and 10 enemies. 
+# Gameplay
+Before choosing a level there are 3 difficulties to pick from that change enemy stats like speed, health and damage. Every level has multiple waves of enemies that the player has to survive to achieve victory. To help the player survive each level starts off with a non-negligible amount of gold that can be used to purchase towers from the store. In the earlier levels some towers are locked and need to be unlocked with gold before they can be bought. Each tower provides its own unique advantages which allows for different strategies to be used. Gold can be earned by defeating enemies, more difficult enemies drop more gold. If an enemy reaches the end of their path the player will receive damage based on the type of enemy. The goal of the game is to beat every wave before your health reaches 0 using the resources available. 
+# Levels
+There are 5 levels in the game each with their own waves, featuring different enemies.
+## Map1
+(Mapo fotkė) This is the first level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES. STARTING MONEY. UNLOCKED TOWERS.
+## Map2
+(Mapo fotkė) This is the second level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
+## Map3
+(Mapo fotkė) This is the third level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
+## Map4
+(Mapo fotkė) This is the fourth level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
+## Map5
+(Mapo fotkė) This is the fifth level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
+# Towers
+## Bomb tower
+(Ingame fotkė su range) The bomb tower is the second tower that is available for purchase from the shop. It has a slower fire rate, but shoots bombs that damage enemies in a small area. A great solution for slime enemies.
+## Crystal 
+(Ingame fotkė su range) The Crystal tower is the fifth tower that is available for purchase from the shop. It has a small range and low damage, but balances it out with having high fire rate. A great combo with the freeze tower.
+## Freeze
+(Ingame fotkė su range) The Freeze tower is the third tower that is available for purchase from the shop. It has a slow fire rate and deals almost no damage, but freezes hit enemies in place for a short period of time. A great combo with the crystal tower.
+## Market
+(Ingame fotkė) The Market tower is the fourth tower that is available for purchase from the shop. It does not damage enemies, but generates a small amount of gold every second.
+## Wizard
+(Ingame fotkė su range) The Wizard tower is the first tower that is available for purchase from the shop. It has a big range with average damage and fire rate.
+# Priešai
+## Archer
+(Sprite) The Archer is a regular enemy. Average speed, low hp, average player damage. 
+## Centaur
+(Sprite) The Centaur is a regular enemy. High speed, average hp, average player damage.
+## Cyclops
+(Sprite) The Cyclops is a regular enemy. Low speed, high hp, high player damage.
+## Ghost
+(Sprite) The ghost is a regular enemy. Average speed, average hp, high player damage.
+## Goose
+(Sprite) The Goose is a regular enemy. Low speed, low hp, low player damage.
+## Hunchback
+(Sprite) The Hunchback is a regular enemy. Low speed, average hp, high player damage.
+## Knight
+(Sprite) The Knight is a regular enemy. Average speed, high hp, average player damage.
+## Necromancer
+(Sprite) The Necromancer is a special enemy. Low speed, very high hp, very high player damage. Can revive dead enemies. Revived enemies only have half hp.
+## Slime
+(Sprite) The Slime is a special enemy. Average speed, high hp, high player damage. On death splits into 5 smaller slimes that have high speed, low health and average player damage. Smaller slimes do not split on death.
+## Witch
+(Sprite) The Witch is a regular enemy. Low Speed, average hp, high player damage.
