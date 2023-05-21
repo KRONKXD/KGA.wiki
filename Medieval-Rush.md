@@ -15,18 +15,30 @@ There are 5 levels in the game each with their own waves, featuring different en
 (Mapo fotkė) This is the fifth level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
 # Towers
 ## Bomb tower
-(Ingame fotkė su range) The bomb tower is the second tower that is available for purchase from the shop. It has a slower fire rate, but shoots bombs that damage enemies in a small area. A great solution for slime enemies.
+The bomb tower is the second tower that is available for purchase from the shop. It has a slower fire rate, but shoots bombs that damage enemies in a small area. A great solution for slime enemies.
+
+![](https://i.imgur.com/35snKwT.png)
 ## Crystal 
-(Ingame fotkė su range) The Crystal tower is the fifth tower that is available for purchase from the shop. It has a small range and low damage, but balances it out with having high fire rate. A great combo with the freeze tower.
+The Crystal tower is the fifth tower that is available for purchase from the shop. It has a small range and low damage, but balances it out with having high fire rate. A great combo with the freeze tower.
+
+![](https://i.imgur.com/Ac6SZ59.png)
 ## Freeze
-(Ingame fotkė su range) The Freeze tower is the third tower that is available for purchase from the shop. It has a slow fire rate and deals almost no damage, but freezes hit enemies in place for a short period of time. A great combo with the crystal tower.
+The Freeze tower is the third tower that is available for purchase from the shop. It has a slow fire rate and deals almost no damage, but freezes hit enemies in place for a short period of time. A great combo with the crystal tower.
+
+![](https://i.imgur.com/vsMx00d.png)
 ## Market
-(Ingame fotkė) The Market tower is the fourth tower that is available for purchase from the shop. It does not damage enemies, but generates a small amount of gold every second.
+The Market tower is the fourth tower that is available for purchase from the shop. It does not damage enemies, but generates a small amount of gold every second.
+
+![](https://i.imgur.com/QJW28kH.png)
 ## Wizard
-(Ingame fotkė su range) The Wizard tower is the first tower that is available for purchase from the shop. It has a big range with average damage and fire rate.
+The Wizard tower is the first tower that is available for purchase from the shop. It has a big range with average damage and fire rate.
+
+![](https://i.imgur.com/3Z4WX9K.png)
 # Priešai
 ## Archer
-![](https://i.imgur.com/4Mgb729.png)The Archer is a regular enemy. Average speed, low hp, average player damage. 
+The Archer is a regular enemy. Average speed, low hp, average player damage. 
+
+![](https://i.imgur.com/EF0xVQ1.png)
 ## Centaur
 (Sprite) The Centaur is a regular enemy. High speed, average hp, average player damage.
 ## Cyclops
