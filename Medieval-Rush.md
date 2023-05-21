@@ -40,9 +40,13 @@ The Archer is a regular enemy. Average speed, low hp, average player damage.
 
 ![](https://i.imgur.com/EF0xVQ1.png)
 ## Centaur
-(Sprite) The Centaur is a regular enemy. High speed, average hp, average player damage.
+The Centaur is a regular enemy. High speed, average hp, average player damage.
+
+![](https://i.imgur.com/KVsblxu.png)
 ## Cyclops
-(Sprite) The Cyclops is a regular enemy. Low speed, high hp, high player damage.
+The Cyclops is a regular enemy. Low speed, high hp, high player damage.
+
+![](https://i.imgur.com/UCpPekv.png)
 ## Ghost
 (Sprite) The ghost is a regular enemy. Average speed, average hp, high player damage.
 ## Goose
