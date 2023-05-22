@@ -1,6 +1,8 @@
 Medieval Rush is a classic tower defense genre game. It features 5 levels, 5 towers and 10 enemies. 
 # Gameplay
 Before choosing a level there are 3 difficulties to pick from that change enemy stats like speed, health and damage. Every level has multiple waves of enemies that the player has to survive to achieve victory. To help the player survive each level starts off with a non-negligible amount of gold that can be used to purchase towers from the store. In the earlier levels some towers are locked and need to be unlocked with gold before they can be bought. Each tower provides its own unique advantages which allows for different strategies to be used. Gold can be earned by defeating enemies, more difficult enemies drop more gold. If an enemy reaches the end of their path the player will receive damage based on the type of enemy. The goal of the game is to beat every wave before your health reaches 0 using the resources available. 
+
+![](https://i.imgur.com/Ww66RIx.png)
 # Levels
 There are 5 levels in the game each with their own waves, featuring different enemies.
 ## Duck hunt
