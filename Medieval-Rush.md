@@ -6,7 +6,7 @@ There are 5 levels in the game each with their own waves, featuring different en
 ## Duck hunt
 ![](https://i.imgur.com/Ud7BsSW.png)
 
-This is the first level of the game. It features 3 waves of enemies. Enemies that are featured in this level are as such: Goose, Cyclops. The player has 250 gold at the start. The only unlocked tower is the wizard tower.
+This is the first level of the game. It features 3 waves of enemies. Enemies that are featured in this level are as such: [Goose](https://github.com/KRONKXD/KGA/wiki/Medieval-Rush#goose), [Cyclops](https://github.com/KRONKXD/KGA/wiki/Medieval-Rush#cyclops). The player has 250 gold at the start. The only unlocked tower is the wizard tower.
 ## Map2
 (Mapo fotkė) This is the second level of the game. It features NUMBER OF WAVES waves of enemies. Enemies that are featured in this level are as such: LIST OF ENEMIES.
 ## Map3
