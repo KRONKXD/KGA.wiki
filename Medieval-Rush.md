@@ -46,28 +46,42 @@ The Crystal tower is the fifth tower that is available for purchase from the sho
 ![](https://i.imgur.com/Ac6SZ59.png)
 # Priešai
 ## Archer
-The Archer is a regular enemy. Average speed, low hp, average player damage. 
+The Archer is a regular enemy. Average speed, low health, average player damage. 
 
 ![](https://i.imgur.com/EF0xVQ1.png)
 ## Centaur
-The Centaur is a regular enemy. High speed, average hp, average player damage.
+The Centaur is a regular enemy. High speed, average health, average player damage.
 
 ![](https://i.imgur.com/KVsblxu.png)
 ## Cyclops
-The Cyclops is a regular enemy. Low speed, high hp, high player damage.
+The Cyclops is a regular enemy. Low speed, high health, high player damage.
 
 ![](https://i.imgur.com/UCpPekv.png)
 ## Ghost
-(Sprite) The ghost is a regular enemy. Average speed, average hp, high player damage.
+The ghost is a regular enemy. Average speed, average health, high player damage.
+
+![](https://i.imgur.com/UcTUJdj.png)
 ## Goose
-(Sprite) The Goose is a regular enemy. Low speed, low hp, low player damage.
+The Goose is a regular enemy. Low speed, low health, low player damage.
+
+![](https://i.imgur.com/FnR8Y4R.png)
 ## Hunchback
-(Sprite) The Hunchback is a regular enemy. Low speed, average hp, high player damage.
+The Hunchback is a regular enemy. Low speed, average health, high player damage.
+
+![](https://i.imgur.com/cHFQdVI.png)
 ## Knight
-(Sprite) The Knight is a regular enemy. Average speed, high hp, average player damage.
+The Knight is a regular enemy. Average speed, high health, average player damage.
+
+![](https://i.imgur.com/W3RNMAW.png)
 ## Necromancer
-(Sprite) The Necromancer is a special enemy. Low speed, very high hp, very high player damage. Can revive dead enemies. Revived enemies only have half hp.
+The Necromancer is a special enemy. Low speed, very high health, very high player damage. Can revive dead enemies. Revived enemies only have half health.
+
+![](https://i.imgur.com/2M31nqA.png)
 ## Slime
-(Sprite) The Slime is a special enemy. Average speed, very high hp, high player damage. On death splits into 5 smaller slimes that have high speed, average health and average player damage. Smaller slimes do not split on death.
+The Slime is a special enemy. Average speed, very high health, high player damage. On death splits into 5 smaller slimes that have high speed, average health and average player damage. Smaller slimes do not split on death.
+
+![](https://i.imgur.com/Q1eoA4r.png)
 ## Witch
-(Sprite) The Witch is a regular enemy. Low Speed, average hp, high player damage.
+The Witch is a regular enemy. Low speed, high health, high player damage.
+
+![](https://i.imgur.com/E6E9acF.png)
