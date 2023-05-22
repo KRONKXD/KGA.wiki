@@ -8,6 +8,8 @@ The game engine we used is Unity. We chose this engine because it is free, very 
 
 We did all of our communication through a discord server we created for this exact purpose.
 
+Our testing process: [Link to Google sheet](https://docs.google.com/spreadsheets/d/10WjZpwGM4N-2DcBkrgnBNMR1xOfp190VRXRpraGz6uo/edit?usp=sharing)
+
 The architecture of the project:
 
 ![](https://i.imgur.com/i7gHTuc.png)
